@@ -86,6 +86,6 @@ MCP client (Claude / Cursor / local app)
 
 ## Links
 
-- Note: *MCP in production: 27 tools, OAuth 2.1 and human approvals* → https://nicolasvirin.com/en/blog/mcp-en-production-27-outils-oauth-2-1
+- Note: *MCP in production: 28 tools, OAuth 2.1 and human approvals* → https://nicolasvirin.com/en/blog/mcp-en-production-27-outils-oauth-2-1
 - Engineering notes: https://nicolasvirin.com/en/engineering
 - Licence: [MIT](./LICENSE)
